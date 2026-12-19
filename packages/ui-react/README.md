@@ -1,5 +1,5 @@
 <div align="center">
-<h1 align="center">🌟 @sgx4u/ui/react 🌟</h1>
+<h1 align="center">🍁 @sgx4u/ui/react 🍁</h1>
 
 <h3 align="center">The React entry of @sgx4u/ui. This folder is its source.</h3>
 

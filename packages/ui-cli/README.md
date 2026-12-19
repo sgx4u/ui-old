@@ -1,5 +1,5 @@
 <div align="center">
-<h1 align="center">🌟 sgx4u-ui 🌟</h1>
+<h1 align="center">🍁 sgx4u-ui 🍁</h1>
 
 <h3 align="center">The command of @sgx4u/ui. This folder is its source.</h3>
 

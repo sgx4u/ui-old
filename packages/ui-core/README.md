@@ -1,5 +1,5 @@
 <div align="center">
-<h1 align="center">🌟 @sgx4u/ui 🌟</h1>
+<h1 align="center">🍁 @sgx4u/ui 🍁</h1>
 
 <h3 align="center">A UI library for people and AI agents: a framework-free core, and a React entry at @sgx4u/ui/react.</h3>
 
